@@ -1,7 +1,6 @@
 from django.contrib import admin
 from .models import Event
 
-admin.register(Event)
 class EventAdmin(admin.ModelAdmin):
     list_display = ('title', 'rating', 'display_showtimes')
     search_fields = ('title',)
@@ -13,5 +12,13 @@ class EventAdmin(admin.ModelAdmin):
     )
 
     def display_showtimes(self, obj):
-        return ", ".join(obj.time) if obj.time else "No showtimes"
-    display_showtimes.short_description = "Showtimes"
+        if isinstance(obj.time, list): 
+            return ", ".join(str(time) for time in obj.time) if obj.time else "No showtimes"
+        elif isinstance(obj.time, (int, float)):  
+            return str(obj.time)
+        else:
+            return "Invalid time format"
+
+
+
+admin.site.register(Event, EventAdmin)

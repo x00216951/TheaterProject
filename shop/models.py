@@ -8,8 +8,8 @@ class Event(models.Model):
         editable=False)
     title = models.CharField(max_length=100)
     description = models.TextField(blank=True)
-    image = models.ImageField(upload_to='media/event-images/')
-    poster = models.ImageField(upload_to='media/event-posters/')
+    image = models.ImageField(upload_to='event-images/')
+    poster = models.ImageField(upload_to='event-posters/')
     time = models.JSONField(default=list)
     rating = models.FloatField(default=0)
 
