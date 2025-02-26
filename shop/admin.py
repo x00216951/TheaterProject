@@ -12,13 +12,9 @@ class EventAdmin(admin.ModelAdmin):
     )
 
     def display_showtimes(self, obj):
-        if isinstance(obj.time, list): 
-            return ", ".join(str(time) for time in obj.time) if obj.time else "No showtimes"
-        elif isinstance(obj.time, (int, float)):  
-            return str(obj.time)
-        else:
-            return "Invalid time format"
-
+        if obj.time:
+            return ", ".join(str(time) for time in obj.time)
+        return "No showtimes"
 
 
 admin.site.register(Event, EventAdmin)
