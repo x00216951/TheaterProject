@@ -15,19 +15,23 @@
     {% include 'navbar.html' %}
 
     <div class="container text-center mt-5">
-        <h2 class="fw-bold">Welcome to Our Events!</h2>
-        <p class="text-secondary">Explore upcoming events below.</p>
+        <h2 class="fw-bold text-uppercase">Welcome to Our Events!</h2>
+        <p class="text-secondary fs-5">Explore upcoming events below.</p>
 
-        <div class="row">
+        <div class="row g-4">
             {% for event in events %}
-                <div class="col-md-4 mb-4">
-                    <div class="card bg-secondary text-light shadow-lg border-0">
-                        <img src="{{ event.poster.url }}" class="card-img-top" alt="{{ event.title }}">
-                        <div class="card-body">
-                            <h5 class="card-title">{{ event.title|upper }}</h5>
-                            <a href="{% url 'event-detail' event.id %}" class="btn btn-outline-light">View Details</a>
+                <div class="col-md-4">
+                    <a href="{% url 'event-detail' event.id %}" class="text-decoration-none">
+                        <div class="card border-0 shadow-lg overflow-hidden position-relative">
+                            <img src="{{ event.poster.url }}" class="card-img-top" alt="{{ event.title }}" style="height: 300px; object-fit: cover;">
+                            <div class="card-body text-center bg-dark text-white">
+                                <h5 class="fw-bold">{{ event.title }}</h5>
+                            </div>
+                            <div class="position-absolute top-0 start-0 w-100 h-100 bg-black opacity-0 hover-opacity-50 d-flex align-items-center justify-content-center">
+                                <span class="btn btn-outline-light fw-bold">View Details</span>
+                            </div>
                         </div>
-                    </div>
+                    </a>
                 </div>
             {% endfor %}
         </div>
