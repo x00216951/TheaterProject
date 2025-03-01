@@ -24,7 +24,7 @@ class Event(models.Model):
     poster = models.ImageField(upload_to='event-posters/')
     day = models.JSONField(default=default_days)  
     rating = models.FloatField(default=0)
+    price = models.DecimalField(max_digits=10, decimal_places=2, default=0.00)
 
     def __str__(self):
         return self.title
-
