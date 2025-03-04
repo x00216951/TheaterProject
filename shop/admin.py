@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Event
+from .models import Event, Product
 
 class EventAdmin(admin.ModelAdmin):
     list_display = ('title', 'rating', 'display_showtimes')
@@ -16,5 +16,10 @@ class EventAdmin(admin.ModelAdmin):
             return ", ".join(str(time) for time in obj.time)
         return "No showtimes"
 
+<<<<<<< Updated upstream
 
 admin.site.register(Event, EventAdmin)
+=======
+admin.site.register(Event, EventAdmin)
+admin.site.register(Product)
+>>>>>>> Stashed changes

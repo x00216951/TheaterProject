@@ -1,4 +1,4 @@
-<!-- {% extends 'base.html' %}
+{% extends 'base.html' %}
 {% block title %}Events{% endblock %}
 
 {% block content %}
@@ -14,11 +14,18 @@
                     <div class="card-body text-center">
                         <h5 class="card-title">{{ event.title|upper }}</h5>
                         <p class="card-text text-muted">Rating: ⭐{{ event.rating }}</p>
-                        <a href="{% url 'event-detail' event.id %}" class="btn btn-primary">View Details</a>
+                        <p class="fw-bold text-primary">€{{ event.price|floatformat:2 }}</p>
+                        <a href="{% url 'shop:event-detail' event.id %}" class="btn btn-primary">View Details</a>
+                        
+                        
+                        <form action="{% url 'cart:add_cart_event' event.id %}" method="POST">
+                            {% csrf_token %}
+                            <button type="submit" class="btn btn-success">Add to Cart</button>
+                        </form>
                     </div>
                 </div>
             </div>
         {% endfor %}
     </div>
 </div>
-{% endblock %} -->
+{% endblock %}

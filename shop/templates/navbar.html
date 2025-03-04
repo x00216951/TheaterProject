@@ -20,14 +20,26 @@
                 </li>
             </ul>
 
-            <form class="d-flex">
-                <div class="input-group">
-                    <input type="text" class="form-control bg-secondary text-light border-0 fs-5" placeholder="Search">
-                    <button class="btn btn-outline-light" type="submit">
-                        <i class="fas fa-search"></i>
-                    </button>
-                </div>
-            </form>
+            <div class="d-flex align-items-center">
+                <!-- Search Form -->
+                <form class="d-flex me-3">
+                    <div class="input-group">
+                        <input type="text" class="form-control bg-secondary text-light border-0 fs-5" placeholder="Search">
+                        <button class="btn btn-outline-light" type="submit">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Cart Icon -->
+                {% if item_count > 0 %}
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="{% url 'cart:cart_detail'%}">
+                            <i class="fas fa-shopping-cart">({{item_count}})</i>
+                        </a>
+                    </li>
+                {% endif %}
+            </div>
         </div>
 
     </div>
