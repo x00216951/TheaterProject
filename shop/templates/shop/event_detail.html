@@ -11,8 +11,13 @@
             <p class="fs-4 text-secondary">{{ event.description }}</p>
             <h3 class="text-warning fw-bold">⭐ {{ event.rating }}</h3>
             <p class="fs-3"><strong>€{{ event.price|floatformat:2 }}</strong></p>
+
+            <a href="{% url 'event_update' event.pk %}">
+                Edit Event
+            </a>
         </div>
     </div>
+
     <div class="mt-5">
         <h2 class="text-center text-light fw-bold display-4">{{ event.title }} Show Times</h2>
         <div class="row justify-content-center mt-4">
@@ -40,4 +45,3 @@
     </div>
 </div>
 {% endblock %}
-

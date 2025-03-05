@@ -31,5 +31,5 @@ class Event(models.Model):
     def __str__(self):
         return self.title
 
-def get_absolute_url(self):
-    return reverse('shop/event_detail', args=[str(self.id)])
+    def get_absolute_url(self):
+        return reverse('shop/event_detail', args=[str(self.id)])
