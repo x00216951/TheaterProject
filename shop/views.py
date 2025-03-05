@@ -1,6 +1,6 @@
 from django.shortcuts import render, get_object_or_404 , redirect
 from .models import Event
-from django.views.generic import CreateView, UpdateView
+from django.views.generic import CreateView, UpdateView, DeleteView
 from django.urls import reverse_lazy
 
 
@@ -33,6 +33,13 @@ class EventUpdateView(UpdateView):
 
     def get_success_url(self):
         return reverse_lazy('event_detail', args=[str(self.object.pk)])  
+
+
+class EventDeleteView(DeleteView):
+    model = Event
+    template_name = 'shop/event_confirm_delete.html'  
+    success_url = reverse_lazy('home')  
+
 
 
 
