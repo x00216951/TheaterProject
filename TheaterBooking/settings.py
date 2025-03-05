@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'shop',
     'django_bootstrap5',
+    'crispy_forms',
 ]
 
 MIDDLEWARE = [
