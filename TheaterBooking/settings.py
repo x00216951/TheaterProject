@@ -37,12 +37,10 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-<<<<<<< Updated upstream
-=======
     'shop',
     'django_bootstrap5',
     'cart',
->>>>>>> Stashed changes
+    'bookings',
 ]
 
 MIDDLEWARE = [
@@ -53,11 +51,8 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
-<<<<<<< Updated upstream
     
-=======
     'middleware.no_cache.NoCacheMiddleware',
->>>>>>> Stashed changes
 ]
 
 ROOT_URLCONF = 'TheaterBooking.urls'

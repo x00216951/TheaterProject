@@ -14,9 +14,6 @@ class Event(models.Model):
     rating = models.FloatField(default=0)
 
     def __str__(self):
-<<<<<<< Updated upstream
-        return self.title
-=======
         return self.title
 
 from django.db import models
@@ -32,4 +29,3 @@ class Product(models.Model):
 
     def __str__(self):
         return self.name
->>>>>>> Stashed changes
