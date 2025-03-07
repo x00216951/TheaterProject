@@ -15,8 +15,10 @@
                 {% csrf_token %}
                 <button type="submit" class="btn btn-success">Add to Cart</button>
             </form>
-            <a href="{% url 'event_update' event.pk %}">Edit Event</a>
-            <a href="{% url 'event_delete' event.pk %}">Delete Event</a>
+            {% if is_manager %}
+                <a href="{% url 'event_update' event.pk %}">Edit Event</a>
+                <a href="{% url 'event_delete' event.pk %}">Delete Event</a>
+            {% endif %}
             
         </div>
     </div>
