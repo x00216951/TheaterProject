@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Event
+from .models import Event, Product
 
 class EventAdmin(admin.ModelAdmin):
     list_display = ('title', 'rating', 'price', 'display_days')
@@ -15,3 +15,4 @@ class EventAdmin(admin.ModelAdmin):
         return obj.day if obj.day else "No schedule"
 
 admin.site.register(Event, EventAdmin)
+admin.site.register(Product)
