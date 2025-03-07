@@ -18,7 +18,7 @@ register_converter(UUIDConverter, 'uuid')
 
 urlpatterns = [
     # Update this to accept a UUID for item_id
-    path('add-to-cart/<uuid:item_id>/', views.add_cart, name='add_cart_event'),
+    path('add_to_cart/<item_id>/', views.add_cart, name='add_cart_event'),
     path('', views.cart_detail, name='cart_detail'),
     path('remove/<uuid:item_id>/', views.cart_remove, name='cart_remove'),
 

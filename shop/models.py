@@ -31,7 +31,7 @@ class Event(models.Model):
         return self.title
 
     def get_absolute_url(self):
-        return reverse('shop/event_detail', args=[str(self.id)])
+        return reverse('events/', args=[str(self.pk)])
 
 class Product(models.Model):
     name = models.CharField(max_length=255)

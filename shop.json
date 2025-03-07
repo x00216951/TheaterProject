@@ -1,0 +1,143 @@
+[
+    {
+        "model": "shop.event",
+        "pk": "1fff1b0d-7756-4495-b8b7-9a5c1890e891",
+        "fields": {
+            "title": "Hamilton",
+            "description": "",
+            "image": "event-images/Hamilton_image.jpg",
+            "poster": "event-posters/Hamilton_poster.jpg",
+            "day": {
+                "monday": [],
+                "tuesday": [],
+                "wednesday": [],
+                "thursday": [],
+                "friday": [],
+                "saturday": [],
+                "sunday": []
+            },
+            "rating": 4.5,
+            "price": "0.00"
+        }
+    },
+    {
+        "model": "shop.event",
+        "pk": "6211d285-6718-47f3-a8a1-6197dac09a99",
+        "fields": {
+            "title": "Chicago",
+            "description": "",
+            "image": "event-images/Chicago_image.jpg",
+            "poster": "event-posters/Chicago_poster.jpg",
+            "day": {
+                "monday": [],
+                "tuesday": [],
+                "wednesday": [],
+                "thursday": [],
+                "friday": [],
+                "saturday": [],
+                "sunday": []
+            },
+            "rating": 3.5,
+            "price": "0.00"
+        }
+    },
+    {
+        "model": "shop.event",
+        "pk": "b364910f-be37-42e3-b15f-7b8c87a8e2a8",
+        "fields": {
+            "title": "The Lion King",
+            "description": "",
+            "image": "event-images/lion_king_real_image.jpg",
+            "poster": "event-posters/lion_king_XPGKuW8.jpg",
+            "day": {
+                "monday": [],
+                "tuesday": [],
+                "wednesday": [],
+                "thursday": [],
+                "friday": [],
+                "saturday": [],
+                "sunday": []
+            },
+            "rating": 4.0,
+            "price": "0.00"
+        }
+    },
+    {
+        "model": "shop.event",
+        "pk": "b3c22834-1f12-42ff-adcf-13badca384c5",
+        "fields": {
+            "title": "Aladdin",
+            "description": "",
+            "image": "event-images/Aladdin_real_image.jpg",
+            "poster": "event-posters/Aladdin_real_image2.jpg",
+            "day": {
+                "monday": [
+                    1.0,
+                    6.3
+                ],
+                "tuesday": [],
+                "wednesday": [
+                    7.0
+                ],
+                "thursday": [
+                    1.0,
+                    7.0
+                ],
+                "friday": [
+                    7.0
+                ],
+                "saturday": [
+                    7.0
+                ],
+                "sunday": [
+                    2.0,
+                    8.0
+                ]
+            },
+            "rating": 4.0,
+            "price": "99.60"
+        }
+    },
+    {
+        "model": "shop.event",
+        "pk": "bd5f5239-98f8-46d8-bda1-72e4d6374e7e",
+        "fields": {
+            "title": "MJ The Musical",
+            "description": "",
+            "image": "event-images/Micheal_jackson_the_musical_image.jpg",
+            "poster": "event-posters/Micheal_jackson_the_musical_poster.jpg",
+            "day": {
+                "monday": [],
+                "tuesday": [],
+                "wednesday": [],
+                "thursday": [],
+                "friday": [],
+                "saturday": [],
+                "sunday": []
+            },
+            "rating": 5.0,
+            "price": "0.00"
+        }
+    },
+    {
+        "model": "shop.event",
+        "pk": "efccda9f-20c3-4863-8e54-369062d40a23",
+        "fields": {
+            "title": "SIX: The Musical",
+            "description": "",
+            "image": "event-images/Six_image.jpg",
+            "poster": "event-posters/Six_poster.jpg",
+            "day": {
+                "monday": [],
+                "tuesday": [],
+                "wednesday": [],
+                "thursday": [],
+                "friday": [],
+                "saturday": [],
+                "sunday": []
+            },
+            "rating": 3.0,
+            "price": "0.00"
+        }
+    }
+]
