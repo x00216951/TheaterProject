@@ -3,6 +3,8 @@ from .models import Event
 from django.views.generic import CreateView, UpdateView, DeleteView
 from django.urls import reverse_lazy
 from django.contrib.auth.mixins import UserPassesTestMixin
+from .forms import ReviewForm
+from django.contrib.auth.decorators import login_required
 
 
 def home(request):
@@ -14,9 +16,27 @@ def event_list(request):
     return render(request, 'shop/event_list.html', {'events': events})
 
 
-def event_detail(request, pk):  
-    event = get_object_or_404(Event, id=pk)  
-    return render(request, 'shop/event_detail.html', {'event': event})
+def event_detail(request, pk):
+    event = get_object_or_404(Event, id=pk)
+    reviews = event.reviews.all()  
+
+    if request.method == "POST":
+        form = ReviewForm(request.POST)
+        if form.is_valid():
+            review = form.save(commit=False)
+            review.event = event
+            review.user = request.user 
+            review.save()
+            return redirect("event_detail", pk=event.pk)
+    else:
+        form = ReviewForm()
+
+    return render(request, "shop/event_detail.html", {
+        "event": event,
+        "reviews": reviews,
+        "form": form
+    })
+
 
 
 class ManagerAccessMixin(UserPassesTestMixin):
