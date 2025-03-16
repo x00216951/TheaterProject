@@ -37,6 +37,9 @@ def event_detail(request, pk):
         "form": form
     })
 
+def event_list(request):
+    events = Event.objects.all()  
+    return render(request, 'shop/event_list.html', {'events': events})
 
 
 class ManagerAccessMixin(UserPassesTestMixin):

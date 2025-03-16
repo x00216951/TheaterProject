@@ -8,4 +8,5 @@ urlpatterns = [
     path('events/new/', EventCreateView.as_view(), name='event_new'),
     path('events/<uuid:pk>/update/', EventUpdateView.as_view(), name='event_update'),
     path('events/<uuid:pk>/delete/', EventDeleteView.as_view(), name='event_delete'),
+    path('events/event_list', event_list, name='all_events'),
 ]
