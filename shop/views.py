@@ -41,6 +41,8 @@ def event_list(request):
     events = Event.objects.all()  
     return render(request, 'shop/event_list.html', {'events': events})
 
+def about_us(request):
+    return render(request, 'shop/about_us.html')
 
 class ManagerAccessMixin(UserPassesTestMixin):
     def test_func(self):
