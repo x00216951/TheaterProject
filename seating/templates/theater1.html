@@ -1,119 +1,112 @@
 
+{% extends 'base.html' %}
+{% load static %}
 
-
-  <!DOCTYPE html>
-  <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"> 
-    <link rel="stylesheet" href="../../static/css/style.css">
-  </head>
-  <body>
-    <table>
-      <tr>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair booked"></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair selected"></td>
-        <td class="chair" onclick=""></td>
-      </tr>
-      <tr>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-      </tr>
-      <tr>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-      </tr>
-      <tr>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-      </tr>
-      <tr>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-      </tr>
-      <tr>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-        <td class="chair" onclick=""></td>
-      </tr>
-    </table>
-  </body>
-  </html>
+{% block content %}
+<div class="seatingContainer">
+  <table>
+    <tr>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat booked"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat selected"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+  </table>
+</div>
+{% endblock content %}

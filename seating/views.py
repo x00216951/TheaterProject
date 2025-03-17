@@ -1,3 +1,4 @@
 from django.shortcuts import render
 
-# Create your views here.
+def seating_selection(request):
+    return render(request, 'theater1.html')

@@ -1,5 +1,6 @@
 from django.db import models
 import uuid
+from shop.models import Event
 
 class Theatre(models.Model):
     id = models.UUIDField(
@@ -17,3 +18,12 @@ class Seat(models.Model):
         default=uuid.uuid4,
         editable=False
     )
+    theatre_id = models.ForeignKey(Theatre,
+                                   related_name='seats',
+                                   on_delete=models.CASCADE),
+    event_id = models.ForeignKey(Event,
+                                 related_name='seats',
+                                 on_delete=models.CASCADE)
+    booked = models.BooleanField(),
+    row = models.CharField(max_length=2),
+    number = models.IntegerField(),

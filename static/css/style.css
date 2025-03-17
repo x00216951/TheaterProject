@@ -1,15 +1,27 @@
-.chair {
+table {
+    justify-self: center;
+    border-collapse: unset;
+}
+
+.seat {
     height: 40px;
     width: 40px;
-    border: 1px solid black;
+    border: 1px solid grey;
     border-top-left-radius: 15px;
     border-top-right-radius: 15px;
+    background-color: white;
+}
+.seat:hover {
+    border: 2px solid grey;
     background-color: beige;
 }
-.chair.selected {
-    background-color: aqua;
+.seat.selected {
+    background-color: bisque;
 }
-.chair.booked {
-    background-color: grey;
-    opacity: 20%;
+.seat.booked {
+    background-color: lightgray;
+    opacity: 30%;
+}
+.seat.booked:hover {
+    border: 1px solid grey;
 }
