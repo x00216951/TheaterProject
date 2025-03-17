@@ -3,7 +3,7 @@ from .models import Event
 from django.views.generic import CreateView, UpdateView, DeleteView
 from django.urls import reverse_lazy
 from django.contrib.auth.mixins import UserPassesTestMixin
-from .forms import ReviewForm
+from .forms import ReviewForm, EventSearchForm
 from django.contrib.auth.decorators import login_required
 
 
@@ -47,6 +47,18 @@ def about_us(request):
 class ManagerAccessMixin(UserPassesTestMixin):
     def test_func(self):
         return self.request.user.groups.filter(name='Manager').exists()
+    
+def event_search_view(request):
+    form = EventSearchForm()
+    results = None
+
+    if 'query' in request.GET:
+        form = EventSearchForm(request.GET)
+        if form.is_valid():
+            query = form.cleaned_data['query']
+            results = Event.objects.filter(title__icontains=query) | Event.objects.filter(description__icontains=query)
+
+    return render(request, 'shop/event_search.html', {'form': form, 'results': results})
 
 
 class EventCreateView(ManagerAccessMixin, CreateView):

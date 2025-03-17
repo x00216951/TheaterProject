@@ -20,7 +20,7 @@
             <h2 class="fw-bold text-uppercase">Welcome to Our Events!</h2>
             <p class="text-secondary fs-5">Explore upcoming events below.</p>
             <div class="row g-4">
-                {% for event in events|slice:":6" %}  {# Show only the first 6 events #}
+                {% for event in events|slice:":6" %}  
                     <div class="col-md-4">
                         <a href="{% url 'event_detail' event.pk %}" class="text-decoration-none">
                             <div class="card border-0 shadow-lg overflow-hidden position-relative">
@@ -33,7 +33,7 @@
                     </div>
                 {% endfor %}
             </div>
-            
+
             {% if events|length > 6 %}
             <div class="mt-4">
                 <a href="{% url 'all_events' %}" class="btn btn-primary">

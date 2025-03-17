@@ -22,13 +22,16 @@
 
             <div class="d-flex align-items-center">
                 <!-- Search Form -->
-                <form class="d-flex me-3">
+                <form class="d-flex me-3" method="GET" action="{% url 'event_search' %}">
                     <div class="input-group">
-                        <input type="text" class="form-control bg-secondary text-light border-0 fs-5" placeholder="Search">
+                        <input type="text" name="q" class="form-control bg-secondary text-light border-0 fs-5" 
+                               placeholder="Search events..." required>
                         <button class="btn btn-outline-light" type="submit">
                             <i class="fas fa-search"></i>
                         </button>
                     </div>
+                </form>
+                
                 </form>
 
                 <!-- Cart Icon -->
