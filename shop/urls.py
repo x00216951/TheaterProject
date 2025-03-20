@@ -1,4 +1,4 @@
-from django.urls import path
+from django.urls import path, include
 from .views import home, event_list, event_detail, EventCreateView, EventUpdateView, EventDeleteView
 
 urlpatterns = [
@@ -8,4 +8,5 @@ urlpatterns = [
     path('events/new/', EventCreateView.as_view(), name='event_new'),
     path('events/<uuid:pk>/update/', EventUpdateView.as_view(), name='event_update'),
     path('events/<uuid:pk>/delete/', EventDeleteView.as_view(), name='event_delete'), 
+    path('events/<uuid:pk>/seating/', include('seating.urls'))
 ]

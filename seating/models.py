@@ -21,9 +21,14 @@ class Seat(models.Model):
     theatre_id = models.ForeignKey(Theatre,
                                    related_name='seats',
                                    on_delete=models.CASCADE),
-    event_id = models.ForeignKey(Event,
-                                 related_name='seats',
-                                 on_delete=models.CASCADE)
-    booked = models.BooleanField(),
     row = models.CharField(max_length=2),
     number = models.IntegerField(),
+
+
+class SeatBooking(models.Model):
+    seat_id = models.ForeignKey(Seat,
+                                on_delete=models.CASCADE)
+    event_id = models.ForeignKey(Event,
+                                 related_name='booked_seats',
+                                 on_delete=models.CASCADE),
+    date = models.DateField(),
