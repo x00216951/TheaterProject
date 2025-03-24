@@ -19,16 +19,21 @@ class Seat(models.Model):
         editable=False
     )
     theatre_id = models.ForeignKey(Theatre,
-                                   related_name='seats',
-                                   on_delete=models.CASCADE),
-    row = models.CharField(max_length=2),
-    number = models.IntegerField(),
+                                   on_delete=models.CASCADE)
+    row = models.CharField(max_length=2)
+    number = models.IntegerField()
 
 
 class SeatBooking(models.Model):
+    id = models.UUIDField(
+        primary_key=True,
+        default=uuid.uuid4,
+        editable=False
+    )
     seat_id = models.ForeignKey(Seat,
                                 on_delete=models.CASCADE)
     event_id = models.ForeignKey(Event,
                                  related_name='booked_seats',
-                                 on_delete=models.CASCADE),
-    date = models.DateField(),
+                                 on_delete=models.CASCADE)
+    date = models.DateField()
+    
