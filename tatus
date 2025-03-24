@@ -1,0 +1,36 @@
+[33mcea4cd3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature-payment-basket[m[33m, [m[1;31morigin/feature-payment-basket[m[33m)[m Added Stripe checkout & thank you page
+[33m944b529[m basket added still gotta do more
+[33m5652f42[m Resolved merge conflict in urls.py
+[33m3ae7c04[m footer.html
+[33mb7421d3[m Added 3 more events
+[33m2210131[m Edited navbar and fixed Events
+[33m784a1c6[m Changed navbar design
+[33mfd11ead[m Edited top-nav bar
+[33m1b12f06[m Slideshow carousel image edited
+[33m0a48215[m Edited navbar
+[33md69a350[m Changed design final commit for today
+[33m21ea793[m Dark theme added
+[33m4008fee[m navbar changed and fixed
+[33ma717a52[m navbar.html
+[33macebdaf[m carousel.html
+[33m544ffc4[m top-navbar.html
+[33m845c15e[m Abel
+[33m03ea746[m Base.html added
+[33m034703b[m urls .py added to shop app
+[33m2e54885[m Media folder added and UUID added to Event class
+[33mf7382ef[m Bootstrap installed
+[33mec6eb67[m Event Admin.py Made
+[33m0dcd3d9[m Event class Made
+[33m4c7dc5e[m basket code, need homepage to link to double check works
+[33m0c43268[m First Commit: Django Project initialized
+[33m35f788a[m Add files via upload
+[33m692d2bb[m Delete IMG_7188.jpeg
+[33m5b212b1[m Delete IMG_7187.jpeg
+[33mb381dbf[m Delete IMG_7186.jpeg
+[33me3b9f45[m Delete IMG_7185.jpeg
+[33m1fd19fc[m Rough sketches of Main functionality
+[33m8eb9982[m Delete Notes/Rough Sketches Of The Main Functionality Of Our Website.pdf
+[33m072030b[m Add files via upload
+[33m33605e0[m Add files via upload
+[33md199cbe[m Create notes.txt
+[33m6be4d19[m Initial commit
