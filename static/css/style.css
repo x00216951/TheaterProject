@@ -1,0 +1,27 @@
+table {
+    justify-self: center;
+    border-collapse: unset;
+}
+
+.seat {
+    height: 40px;
+    width: 40px;
+    border: 1px solid grey;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    background-color: white;
+}
+.seat:hover {
+    border: 2px solid grey;
+    background-color: beige;
+}
+.seat.selected {
+    background-color: bisque;
+}
+.seat.booked {
+    background-color: lightgray;
+    opacity: 30%;
+}
+.seat.booked:hover {
+    border: 1px solid grey;
+}
