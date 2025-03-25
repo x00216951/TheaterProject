@@ -1,6 +1,7 @@
 const seatingCount = document.getElementById('selectedCount');
 const submitButton = document.getElementById('bookingButton');
 
+
 $.ajax({
   url: window.location.href + "get-seats/",
   type: "GET",
