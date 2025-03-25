@@ -1,29 +1,19 @@
 {% extends 'base.html' %}
-{% block title %}Events{% endblock %}
 
 {% block content %}
-<div class="container mt-5">
-    <h2 class="text-center">Upcoming Events</h2>
-    <p class="text-center">Find and explore exciting events happening near you.</p>
-
-    <div class="row">
+<div class="container text-center mt-5">
+    <h2 class="fw-bold text-uppercase">All Events</h2>
+    <div class="row g-4">
         {% for event in events %}
-            <div class="col-md-4 mb-4">
-                <div class="card shadow-sm">
-                    <img src="{{ event.image.url }}" class="card-img-top" alt="{{ event.title }}">
-                    <div class="card-body text-center">
-                        <h5 class="card-title">{{ event.title|upper }}</h5>
-                        <p class="card-text text-muted">Rating: ⭐{{ event.rating }}</p>
-                        <p class="fw-bold text-primary">€{{ event.price|floatformat:2 }}</p>
-                        <a href="{% url 'shop:event-detail' event.id %}" class="btn btn-primary">View Details</a>
-                        
-                        
-                        <form action="{% url 'cart:add_cart_event' event.id %}" method="POST">
-                            {% csrf_token %}
-                            <button type="submit" class="btn btn-success">Add to Cart</button>
-                        </form>
+            <div class="col-md-4">
+                <a href="{% url 'event_detail' event.pk %}" class="text-decoration-none">
+                    <div class="card border-0 shadow-lg overflow-hidden position-relative">
+                        <img src="{{ event.poster.url }}" class="card-img-top" alt="{{ event.title }}" style="height: 300px; object-fit: cover;">
+                        <div class="card-body text-center bg-dark text-white">
+                            <h5 class="fw-bold">{{ event.title }}</h5>
+                        </div>
                     </div>
-                </div>
+                </a>
             </div>
         {% endfor %}
     </div>
