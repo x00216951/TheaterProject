@@ -65,7 +65,7 @@ def cart_detail(request, total=0, counter=0, cart_items=None):
                         'product_data': {
                             'name': 'Your Theater Booking',
                         },
-                        'unit_amount': stripe_total,
+                        'unit_amount': int(stripe_total * 100)  
                     },
                     'quantity': 1,
                 }],
@@ -73,7 +73,7 @@ def cart_detail(request, total=0, counter=0, cart_items=None):
  		        billing_address_collection='required', 
                 shipping_address_collection={},
                 payment_intent_data={'description': description},
-                success_url=request.build_absolute_uri(reverse('shop:all_products')), 
+                success_url = request.build_absolute_uri(reverse('shop:all_events')),
                 cancel_url=request.build_absolute_uri(reverse('cart:cart_detail')),    
             )
             # Redirect to Stripe Checkout

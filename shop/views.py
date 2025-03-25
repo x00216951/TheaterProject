@@ -8,7 +8,7 @@ from django.contrib.auth.decorators import login_required
 
 
 def home(request):
-    events = Event.objects.all()
+    events = Event.objects.all()  # ✅ defines 'events'
     return render(request, 'base.html', {'events': events})
 
 def event_list(request):

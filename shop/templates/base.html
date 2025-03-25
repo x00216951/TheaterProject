@@ -22,7 +22,7 @@
             <div class="row g-4">
                 {% for event in events|slice:":6" %}  
                     <div class="col-md-4">
-                        <a href="{% url 'event_detail' event.pk %}" class="text-decoration-none">
+                        <a href="{% url 'shop:event_detail' event.pk %}" class="text-decoration-none">
                             <div class="card border-0 shadow-lg overflow-hidden position-relative">
                                 <img src="{{ event.poster.url }}" class="card-img-top" alt="{{ event.title }}" style="height: 300px; object-fit: cover;">
                                 <div class="card-body text-center bg-dark text-white">
@@ -36,7 +36,7 @@
 
             {% if events|length > 6 %}
             <div class="mt-4">
-                <a href="{% url 'all_events' %}" class="btn btn-primary">
+                <a href="{% url 'shop:all_events' %}" class="btn btn-primary">
                     See {{ events|length|add:"-6" }} more events
                 </a>
             </div>

@@ -11,7 +11,7 @@ urlpatterns = [
     path('events/<uuid:pk>/delete/', EventDeleteView.as_view(), name='event_delete'), 
     path('events/<uuid:pk>/seating/', include('seating.urls')),
     path('events/<uuid:pk>/delete/', EventDeleteView.as_view(), name='event_delete'),
-    path('events/event_list', event_list, name='all_events'),
+    path('events/', event_list, name='all_events'),  # ✅ cleaner, matches intent
     path('about-us/', about_us, name='about_us'),
     path('search/', include('search_app.urls')),
 ]

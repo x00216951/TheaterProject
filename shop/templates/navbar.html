@@ -1,7 +1,7 @@
 <nav class="navbar navbar-expand-lg py-4 shadow-lg" style="background-color: #2b2f35; border-bottom: 4px solid white;">
     <div class="container" style="max-width: 1100px;"> 
 
-        <a class="navbar-brand fw-bold text-light fs-3" href="{% url 'home' %}">StagePass.Com</a>
+        <a class="navbar-brand" href="/">StagePass.Com</a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
             <span class="navbar-toggler-icon"></span>
@@ -10,10 +10,12 @@
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav me-auto">
                 <li class="nav-item">
-                    <a class="nav-link fw-bold text-light px-4 fs-5" href="{% url 'all_events' %}"> All Shows</a>
+                    <a class="nav-link fw-bold text-light px-4 fs-5" href="{% url 'shop:all_events' %}"> All Shows</a>
+
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link fw-bold text-light px-4 fs-5" href="{% url 'about_us' %}">About Us</a>
+                    <a class="nav-link fw-bold text-light px-4 fs-5" href="{% url 'shop:about_us' %}">About Us</a>
+
                 </li>
                 <li class="nav-item">
                     <a class="nav-link fw-bold text-light px-4 fs-5" href="#">Actors</a>
@@ -22,7 +24,7 @@
 
             <div class="d-flex align-items-center">
                 <!-- Search Form -->
-                <form class="d-flex me-3" method="GET" action="{% url 'event_search' %}">
+                <form class="d-flex me-3" method="GET" action="{% url 'shop:event_search' %}">
                     <div class="input-group">
                         <input type="text" name="q" class="form-control bg-secondary text-light border-0 fs-5" 
                                placeholder="Search events..." required>
