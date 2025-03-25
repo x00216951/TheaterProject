@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     # custom apps
     'accounts',
     'shop',
+    'seating',
     # 3rd party
     'crispy_forms',
     'crispy_bootstrap5',

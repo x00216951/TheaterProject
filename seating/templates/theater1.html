@@ -1,0 +1,149 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="col-4 text-center seatHeading">
+  <img src="{{ event.poster.url }}" class="img-fluid rounded shadow-lg" alt="{{ event.title }} Poster">
+  <h1 class="fw-bold">{{ event.title }} Tickets</h1>
+</div>
+
+<div class="seatingContainer">
+  <table id="seatingTable">
+    <tr id="A">
+      <td>A</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr id="B">
+      <td>B</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr id="C">
+      <td>C</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr id="D">
+      <td>D</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr id="E">
+      <td>E</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr id="F">
+      <td>F</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+      <td>4</td>
+      <td>5</td>
+      <td>6</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>7</td>
+      <td>8</td>
+      <td>9</td>
+      <td>10</td>
+      <td>11</td>
+      <td>12</td>
+    </tr>
+  </table>
+</div>
+<div class="summaryBooking">
+  <p id="selectedCount"></p>
+  <p id="total">Current Total: </p>
+  <form action="{% url 'cart:add_cart_event' event.id %}" method="POST">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-success" id="bookingButton">Add to Cart</button>
+  </form>
+</div>
+{% endblock content %}
