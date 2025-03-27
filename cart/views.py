@@ -65,7 +65,7 @@ def cart_detail(request, total=0, counter=0, cart_items=None):
                         'product_data': {
                             'name': 'Your Theater Booking',
                         },
-                        'unit_amount': int(stripe_total * 100)  
+                        'unit_amount': int(stripe_total)  
                     },
                     'quantity': 1,
                 }],
@@ -104,4 +104,13 @@ def cart_remove(request, item_id):
     else:
         cart_item.delete()
     
+    return redirect('cart:cart_detail')
+
+
+def full_remove(request, item_id):
+    """Removes the entire event from the cart regardless of quantity."""
+    cart = Cart.objects.get(cart_id=_cart_id(request))
+    event = get_object_or_404(Event, id=item_id)
+    cart_item = CartItem.objects.get(event=event, cart=cart)
+    cart_item.delete()
     return redirect('cart:cart_detail')

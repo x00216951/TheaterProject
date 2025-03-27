@@ -1,5 +1,5 @@
 from django.urls import path, include
-
+from seating.views import seating_selection
 from .views import home, event_list, event_detail, about_us, EventCreateView, EventUpdateView, EventDeleteView
 
 urlpatterns = [
@@ -9,8 +9,7 @@ urlpatterns = [
     path('events/new/', EventCreateView.as_view(), name='event_new'),
     path('events/<uuid:pk>/update/', EventUpdateView.as_view(), name='event_update'),
     path('events/<uuid:pk>/delete/', EventDeleteView.as_view(), name='event_delete'), 
-    path('events/<uuid:pk>/seating/', include('seating.urls')),
-    path('events/<uuid:pk>/delete/', EventDeleteView.as_view(), name='event_delete'),
+    path('events/<uuid:pk>/seating/', seating_selection, name='seating'),
     path('events/', event_list, name='all_events'),  # ✅ cleaner, matches intent
     path('about-us/', about_us, name='about_us'),
     path('search/', include('search_app.urls')),

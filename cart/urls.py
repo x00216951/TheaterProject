@@ -1,6 +1,10 @@
 from django.urls import path, register_converter
 from uuid import UUID
 from . import views
+from .views import full_remove
+
+
+
 
 app_name = 'cart'
 
@@ -21,5 +25,7 @@ urlpatterns = [
     path('add_to_cart/<item_id>/', views.add_cart, name='add_cart_event'),
     path('', views.cart_detail, name='cart_detail'),
     path('remove/<uuid:item_id>/', views.cart_remove, name='cart_remove'),
+    path('remove/<uuid:event_id>/', full_remove, name='full_remove'),
+
 
 ]
