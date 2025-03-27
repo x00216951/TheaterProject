@@ -16,5 +16,7 @@ urlpatterns = [
     path('remove/<int:product_id>/', remove_from_basket, name='remove_from_basket'),
     path('cart/', include('cart.urls')),
     path('book-seats/', book_seats, name='book_seats'),
+    path('contact/', include('contact.urls')),
+
     
 ]+ static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

@@ -47,6 +47,9 @@ INSTALLED_APPS = [
     'cart',
     'bookings',
     'search_app',
+    'contact',
+    'widget_tweaks', #this basically lil add on to make contactus page thing sbigger
+
 ]
 
 MIDDLEWARE = [
@@ -153,7 +156,14 @@ LOGOUT_REDIRECT_URL = "home"
 CRISPY_ALLOWED_TEMPLATE_PACKS = 'bootstrap5'
 CRISPY_TEMPLATE_PACK = 'bootstrap5'
 
-EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+EMAIL_HOST = 'localhost'
+EMAIL_PORT = 1025
+DEFAULT_FROM_EMAIL = 'no-reply@stagepass.com'
+
+
+
+
 MEDIA_URL = 'media/'
 MEDIA_ROOT = str(BASE_DIR.joinpath('media'))
 
