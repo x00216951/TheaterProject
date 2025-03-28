@@ -58,7 +58,6 @@ function addToCart() {
       number: [ ...selectedSeats[i].parentNode.getElementsByClassName('seat')].indexOf(selectedSeats[i]) + 1
     })
   }
-  console.log(JSON.stringify({ seats_in: seatData }))
   // Ajax function to send the post request to django route
   $.ajax({
     url: "/cart/add_to_cart/" + eventId + "/",
@@ -69,7 +68,10 @@ function addToCart() {
       "X-CSRFToken": getCSRFToken()
     },
     success: function(response) {
-       
+      alert(response.message);
+      if (response.redirect_url) {
+        window.location.href = "/cart/"
+      }
     },
     error: function(xhr, status, error) {
         console.error("AJAX Error: " + status + error);

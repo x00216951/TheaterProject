@@ -54,6 +54,11 @@
                                     Unit Price: €{{ cart_item.event.price }}
                                     <br>
                                     Qty: {{ cart_item.quantity }} x €{{ cart_item.event.price }}
+                                    <br>
+                                    Seats:
+                                    {% for seat in cart_item.seats %}
+                                        {{seat.row}}{{seat.number}}
+                                    {% endfor %}
                                 </td>
                                 <td>
                                     €{{ cart_item.sub_total }}
