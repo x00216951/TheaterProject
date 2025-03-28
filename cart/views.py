@@ -14,7 +14,7 @@ def _cart_id(request):
         cart = request.session.create()
     return cart
 
-def add_cart(request, item_id, item_type=None):
+def add_cart(request, item_id, item_type=None, seats_in=None):
 
 
     cart, created = Cart.objects.get_or_create(cart_id=_cart_id(request))
@@ -26,9 +26,10 @@ def add_cart(request, item_id, item_type=None):
     cart_item, created = CartItem.objects.get_or_create(
         cart=cart, 
         event=event,
+        # seats=seats_in
         defaults={"quantity": 1}
     )
-
+    
     # Increase da  quantity
     if not created:
         cart_item.quantity += 1

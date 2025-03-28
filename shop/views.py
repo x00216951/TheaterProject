@@ -63,7 +63,7 @@ def event_search_view(request):
 
 class EventCreateView(ManagerAccessMixin, CreateView):
     model = Event
-    fields = ['title', 'description', 'image', 'poster', 'day', 'rating', 'price']
+    fields = ['title', 'description', 'image', 'poster', 'day', 'price']
     template_name = "shop/event_new.html"
     success_url = reverse_lazy('home')  
 
@@ -71,7 +71,7 @@ class EventCreateView(ManagerAccessMixin, CreateView):
 class EventUpdateView(ManagerAccessMixin, UpdateView):
     model = Event
     template_name = 'shop/event_update.html'
-    fields = ['title', 'image', 'poster', 'rating', 'price', 'day']
+    fields = ['title', 'image', 'poster', 'price', 'day']
 
     def get_success_url(self):
         return reverse_lazy('event_detail', args=[str(self.object.pk)])  

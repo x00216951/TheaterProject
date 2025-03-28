@@ -1,7 +1,7 @@
 const seatingCount = document.getElementById('selectedCount');
 const submitButton = document.getElementById('bookingButton');
 
-
+// Function that gets called when the site is loaded to give all the seats that are booked in the database the class booked
 $.ajax({
   url: window.location.href + "get-seats/",
   type: "GET",
@@ -9,7 +9,6 @@ $.ajax({
   success: function(response) {
       $.each(response.data, function(index, item) {
           document.getElementById(item.row).getElementsByClassName('seat')[item.number - 1].classList.add('booked');
-          // console.log(document.getElementById(item.row).getElementsByClassName('seat'));
       });
   },
   error: function(xhr, status, error) {
@@ -46,5 +45,10 @@ function updateSelectedCount() {
     submitButton.disabled = true;
   }
 
+}
+
+function addToCart() {
+  let selectedSeats = document.getElementsByClassName('selected');
+  console.log(selectedSeats);
 }
 
