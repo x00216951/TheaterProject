@@ -19,7 +19,7 @@ class CartItem(models.Model):
     cart = models.ForeignKey(Cart, on_delete=models.CASCADE)
     quantity = models.PositiveIntegerField(default=1)
     active = models.BooleanField(default=True)
-    # seats = models.JSONField(default=dict)
+    seats = models.JSONField(default=dict)
 
 class Meta:
     db_table = 'CartItem'

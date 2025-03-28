@@ -5,7 +5,7 @@ from django.core.exceptions import ObjectDoesNotExist
 import stripe
 from django.conf import settings
 from django.urls import reverse
-
+import json
 
 def _cart_id(request):
     """Retrieves or creates a session-based cart ID."""
@@ -14,28 +14,29 @@ def _cart_id(request):
         cart = request.session.create()
     return cart
 
-def add_cart(request, item_id, item_type=None, seats_in=None):
+def add_cart(request, item_id):
 
+    if request.method == "POST":
+        seats_in = json.loads(request.body).get("seats_in")
+        cart, created = Cart.objects.get_or_create(cart_id=_cart_id(request))
+        
+        # Get da eventttt (tryna add comments for you guys incase i aint responding :p)
+        event = get_object_or_404(Event, id=item_id)
 
-    cart, created = Cart.objects.get_or_create(cart_id=_cart_id(request))
+        # Get or create aaaa cart item
+        cart_item, created = CartItem.objects.get_or_create(
+            cart=cart, 
+            event=event,
+            #seats=seats_in,
+            defaults={"quantity": 1}
+        )
+        
+        # Increase da  quantity
+        if not created:
+            cart_item.quantity += 1
 
-    # Get da eventttt (tryna add comments for you guys incase i aint responding :p)
-    event = get_object_or_404(Event, id=item_id)
-
-    # Get or create aaaa cart item
-    cart_item, created = CartItem.objects.get_or_create(
-        cart=cart, 
-        event=event,
-        # seats=seats_in
-        defaults={"quantity": 1}
-    )
-    
-    # Increase da  quantity
-    if not created:
-        cart_item.quantity += 1
-
-    cart_item.save()
-    return redirect('cart:cart_detail')
+        cart_item.save()
+        #return redirect('cart:cart_detail')
 
 def cart_detail(request, total=0, counter=0, cart_items=None):
     """Displays the cart details for events."""

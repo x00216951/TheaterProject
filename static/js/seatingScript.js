@@ -1,5 +1,6 @@
 const seatingCount = document.getElementById('selectedCount');
 const submitButton = document.getElementById('bookingButton');
+const eventId = window.location.href.split('/')[4];
 
 // Function that gets called when the site is loaded to give all the seats that are booked in the database the class booked
 $.ajax({
@@ -49,6 +50,35 @@ function updateSelectedCount() {
 
 function addToCart() {
   let selectedSeats = document.getElementsByClassName('selected');
-  console.log(selectedSeats);
+  let seatData = { seats: []};
+  // loop to populate json with selected seats
+  for (let i = 0; i < selectedSeats.length; i++) {
+    seatData.seats.push({
+      row: selectedSeats[i].parentNode.getAttribute('id'),
+      number: [ ...selectedSeats[i].parentNode.getElementsByClassName('seat')].indexOf(selectedSeats[i]) + 1
+    })
+  }
+  console.log(JSON.stringify({ seats_in: seatData }))
+  // Ajax function to send the post request to django route
+  $.ajax({
+    url: "/cart/add_to_cart/" + eventId + "/",
+    type: "POST",
+    dataType: "json",
+    data: JSON.stringify({ seats_in: seatData }),
+    headers: {
+      "X-CSRFToken": getCSRFToken()
+    },
+    success: function(response) {
+       
+    },
+    error: function(xhr, status, error) {
+        console.error("AJAX Error: " + status + error);
+    }
+  });
 }
-
+// function to get csrf token for django function
+function getCSRFToken() {
+  return document.cookie.split("; ")
+      .find(row => row.startsWith("csrftoken="))
+      ?.split("=")[1];
+}
