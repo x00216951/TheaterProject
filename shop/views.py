@@ -5,6 +5,7 @@ from django.urls import reverse_lazy
 from django.contrib.auth.mixins import UserPassesTestMixin
 from .forms import ReviewForm, EventSearchForm
 from django.contrib.auth.decorators import login_required
+from django.urls import reverse
 
 
 def home(request):
@@ -27,7 +28,7 @@ def event_detail(request, pk):
             review.event = event
             review.user = request.user 
             review.save()
-            return redirect("event_detail", pk=event.pk)
+            return redirect(reverse("shop:event_detail", args=[str(event.pk)]))
     else:
         form = ReviewForm()
 
