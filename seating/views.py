@@ -1,8 +1,9 @@
-from django.shortcuts import render, get_object_or_404
+from django.shortcuts import render, get_object_or_404, redirect
 from shop.models import Event
 from django.http import JsonResponse
 from django.shortcuts import get_object_or_404
 from .models import SeatBooking, Seat
+
 
 def seating_selection(request, pk):
     event = get_object_or_404(Event, id=pk)  
@@ -11,7 +12,8 @@ def seating_selection(request, pk):
 
 def get_booked_seats(request, pk):
     if request.headers.get('X-Requested-With') == 'XMLHttpRequest':
-        booked_seats = SeatBooking.objects.select_related('seat_id')
+        print(pk)
+        booked_seats = SeatBooking.objects.filter(event_id=pk).select_related('seat_id')
         data = [
             {
                 'row': seat.seat_id.row,
@@ -21,7 +23,3 @@ def get_booked_seats(request, pk):
         ]
         return JsonResponse({'data': data}, safe=False)
     return JsonResponse({'error': 'Invalid request'}, status=400)
-
-def book_seats(request, pk, seats, date):
-    for seat in seats:
-        SeatBooking.objects.create(seat.seat_id, event_id=pk, date=date)

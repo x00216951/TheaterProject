@@ -16,7 +16,6 @@
                 "saturday": [],
                 "sunday": []
             },
-            "rating": 4.5,
             "price": "0.00"
         }
     },
@@ -37,7 +36,6 @@
                 "saturday": [],
                 "sunday": []
             },
-            "rating": 3.5,
             "price": "0.00"
         }
     },
@@ -58,7 +56,6 @@
                 "saturday": [],
                 "sunday": []
             },
-            "rating": 4.0,
             "price": "0.00"
         }
     },
@@ -94,7 +91,6 @@
                     8.0
                 ]
             },
-            "rating": 4.0,
             "price": "99.60"
         }
     },
@@ -115,7 +111,6 @@
                 "saturday": [],
                 "sunday": []
             },
-            "rating": 5.0,
             "price": "0.00"
         }
     },
@@ -136,7 +131,6 @@
                 "saturday": [],
                 "sunday": []
             },
-            "rating": 3.0,
             "price": "0.00"
         }
     }

@@ -1,5 +1,6 @@
 from django.db import models
 from shop.models import Product, Event
+from seating.models import SeatBooking
 
 class Cart(models.Model):
     cart_id = models.CharField(max_length=250, blank=True)
@@ -18,6 +19,7 @@ class CartItem(models.Model):
     cart = models.ForeignKey(Cart, on_delete=models.CASCADE)
     quantity = models.PositiveIntegerField(default=1)
     active = models.BooleanField(default=True)
+    seats = models.JSONField(default=dict)
 
 class Meta:
     db_table = 'CartItem'

@@ -16,8 +16,8 @@
                 <button type="submit" class="btn btn-success">Add to Cart</button>
             </form>
             {% if is_manager %}
-                <a href="{% url 'event_update' event.pk %}">Edit Event</a>
-                <a href="{% url 'event_delete' event.pk %}">Delete Event</a>
+                <a href="{% url 'shop:event_update' event.pk %}">Edit Event</a>
+                <a href="{% url 'shop:event_delete' event.pk %}">Delete Event</a>
             {% endif %}
             
         </div>
@@ -35,7 +35,7 @@
                         <div class="card-body">
                             {% if times %}
                                 {% for time in times %}
-                                    <a class="btn btn-outline-primary btn-lg w-100 mb-2 fs-5" href="{% url 'theater' event.id %}">
+                                    <a class="btn btn-outline-primary btn-lg w-100 mb-2 fs-5" href="{% url 'shop:seating' event.id %}">
                                         {{ time|floatformat:2 }}
                                     </a>
                                 {% endfor %}
