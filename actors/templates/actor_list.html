@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div id="actor_list">
+    {% for actor in actors %}
+            <div class="card" style="width: 12rem;">
+                <img src="{{ actor.portrait.url }}" alt="Actor {{actor.fname}} {{actor.lname}}" class="card-img-top">
+                <div class="card-body">
+                    <div class="card-title">{{actor.fname}} {{actor.lname}}</div>
+                </div>
+            </div>
+    {% endfor %}
+</div>
+{% endblock %}

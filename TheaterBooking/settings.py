@@ -41,13 +41,14 @@ INSTALLED_APPS = [
     'accounts',
     'shop',
     'seating',
-    # 3rd party
-    'crispy_forms',
-    'crispy_bootstrap5',
-    'cart',
+     'cart',
     'bookings',
     'search_app',
     'contact',
+    'actors',
+    # 3rd party
+    'crispy_forms',
+    'crispy_bootstrap5',
     'widget_tweaks', #this basically lil add on to make contactus page thing sbigger
 
 ]
