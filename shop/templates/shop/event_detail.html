@@ -48,6 +48,17 @@
             {% endfor %}
         </div>
     </div>
+    <div class="row actors justify-content-center">
+        <h3>Actors:</h3>
+        {% for actor in event.event_actors.all %}
+            <div class="card" style="width: 6rem; height: 8rem;">
+                <img src="{{ actor.portrait.url }}" alt="Actor {{actor.fname}} {{actor.lname}}" class="card-img-top">
+                <div class="card-body">
+                    <div class="cart-text">{{ actor.fname }}</div>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
     {% include 'shop/review.html' %}
 </div>
 {% endblock %}
