@@ -1,137 +1,514 @@
 [
-    {
-        "model": "shop.event",
-        "pk": "1fff1b0d-7756-4495-b8b7-9a5c1890e891",
-        "fields": {
-            "title": "Hamilton",
-            "description": "",
-            "image": "event-images/Hamilton_image.jpg",
-            "poster": "event-posters/Hamilton_poster.jpg",
-            "day": {
-                "monday": [],
-                "tuesday": [],
-                "wednesday": [],
-                "thursday": [],
-                "friday": [],
-                "saturday": [],
-                "sunday": []
-            },
-            "price": "0.00"
-        }
+{
+  "model": "shop.event",
+  "pk": "00f55524-ac73-41ae-ae7c-005ac1d357de",
+  "fields": {
+    "title": "The Outsiders",
+    "description": "",
+    "image": "event-images/TheOurtsidersImg.jpg",
+    "poster": "event-posters/TheOutsiders.jpeg",
+    "day": {
+      "monday": [],
+      "tuesday": [],
+      "wednesday": [
+        14.0
+      ],
+      "thursday": [
+        13.0,
+        19.0
+      ],
+      "friday": [
+        19.0
+      ],
+      "saturday": [
+        14.0,
+        20.0
+      ],
+      "sunday": [
+        15.0
+      ]
     },
-    {
-        "model": "shop.event",
-        "pk": "6211d285-6718-47f3-a8a1-6197dac09a99",
-        "fields": {
-            "title": "Chicago",
-            "description": "",
-            "image": "event-images/Chicago_image.jpg",
-            "poster": "event-posters/Chicago_poster.jpg",
-            "day": {
-                "monday": [],
-                "tuesday": [],
-                "wednesday": [],
-                "thursday": [],
-                "friday": [],
-                "saturday": [],
-                "sunday": []
-            },
-            "price": "0.00"
-        }
+    "average_rating": 0.0,
+    "price": "96.29"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "011d4e25-df95-4231-bedb-8f17349f02d9",
+  "fields": {
+    "title": "Gypsy",
+    "description": "",
+    "image": "event-images/Gypsy_image_N0ut0l0.jpeg",
+    "poster": "event-posters/Gypsy_poster_yoTI7B1.jpg",
+    "day": {
+      "monday": [
+        7.0
+      ],
+      "tuesday": [],
+      "wednesday": [],
+      "thursday": [],
+      "friday": [],
+      "saturday": [],
+      "sunday": []
     },
-    {
-        "model": "shop.event",
-        "pk": "b364910f-be37-42e3-b15f-7b8c87a8e2a8",
-        "fields": {
-            "title": "The Lion King",
-            "description": "",
-            "image": "event-images/lion_king_real_image.jpg",
-            "poster": "event-posters/lion_king_XPGKuW8.jpg",
-            "day": {
-                "monday": [],
-                "tuesday": [],
-                "wednesday": [],
-                "thursday": [],
-                "friday": [],
-                "saturday": [],
-                "sunday": []
-            },
-            "price": "0.00"
-        }
+    "average_rating": 0.0,
+    "price": "100.00"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "1fff1b0d-7756-4495-b8b7-9a5c1890e891",
+  "fields": {
+    "title": "Hamilton",
+    "description": "",
+    "image": "event-images/Hamilton_image.jpg",
+    "poster": "event-posters/Hamilton_poster.jpg",
+    "day": {
+      "monday": [],
+      "tuesday": [],
+      "wednesday": [],
+      "thursday": [],
+      "friday": [],
+      "saturday": [],
+      "sunday": []
     },
-    {
-        "model": "shop.event",
-        "pk": "b3c22834-1f12-42ff-adcf-13badca384c5",
-        "fields": {
-            "title": "Aladdin",
-            "description": "",
-            "image": "event-images/Aladdin_real_image.jpg",
-            "poster": "event-posters/Aladdin_real_image2.jpg",
-            "day": {
-                "monday": [
-                    1.0,
-                    6.3
-                ],
-                "tuesday": [],
-                "wednesday": [
-                    7.0
-                ],
-                "thursday": [
-                    1.0,
-                    7.0
-                ],
-                "friday": [
-                    7.0
-                ],
-                "saturday": [
-                    7.0
-                ],
-                "sunday": [
-                    2.0,
-                    8.0
-                ]
-            },
-            "price": "99.60"
-        }
+    "average_rating": 0.0,
+    "price": "0.00"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "3fec82c0-9b17-4f5a-8e3c-aff8b1b93803",
+  "fields": {
+    "title": "Hell's Kitchen",
+    "description": "",
+    "image": "event-images/HellKitchenImg.jpg",
+    "poster": "event-posters/HellKitchenPoster.jpeg",
+    "day": {
+      "monday": [],
+      "tuesday": [
+        19.0
+      ],
+      "wednesday": [
+        14.0,
+        19.3
+      ],
+      "thursday": [
+        19.0
+      ],
+      "friday": [
+        19.0
+      ],
+      "saturday": [
+        14.0,
+        20.0
+      ],
+      "sunday": [
+        15.0
+      ]
     },
-    {
-        "model": "shop.event",
-        "pk": "bd5f5239-98f8-46d8-bda1-72e4d6374e7e",
-        "fields": {
-            "title": "MJ The Musical",
-            "description": "",
-            "image": "event-images/Micheal_jackson_the_musical_image.jpg",
-            "poster": "event-posters/Micheal_jackson_the_musical_poster.jpg",
-            "day": {
-                "monday": [],
-                "tuesday": [],
-                "wednesday": [],
-                "thursday": [],
-                "friday": [],
-                "saturday": [],
-                "sunday": []
-            },
-            "price": "0.00"
-        }
+    "average_rating": 0.0,
+    "price": "53.16"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "6211d285-6718-47f3-a8a1-6197dac09a99",
+  "fields": {
+    "title": "Chicago",
+    "description": "",
+    "image": "event-images/Chicago_image.jpg",
+    "poster": "event-posters/Chicago_poster.jpg",
+    "day": {
+      "monday": [
+        7.0
+      ],
+      "tuesday": [],
+      "wednesday": [],
+      "thursday": [],
+      "friday": [],
+      "saturday": [],
+      "sunday": []
     },
-    {
-        "model": "shop.event",
-        "pk": "efccda9f-20c3-4863-8e54-369062d40a23",
-        "fields": {
-            "title": "SIX: The Musical",
-            "description": "",
-            "image": "event-images/Six_image.jpg",
-            "poster": "event-posters/Six_poster.jpg",
-            "day": {
-                "monday": [],
-                "tuesday": [],
-                "wednesday": [],
-                "thursday": [],
-                "friday": [],
-                "saturday": [],
-                "sunday": []
-            },
-            "price": "0.00"
-        }
-    }
+    "average_rating": 0.0,
+    "price": "0.00"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "63a80d1d-847e-42f9-b492-dded608e9732",
+  "fields": {
+    "title": "Moulin Rouge! The Musical",
+    "description": "",
+    "image": "event-images/MoulinIMg.jpeg",
+    "poster": "event-posters/MoulinPOster.jpeg",
+    "day": {
+      "monday": [],
+      "tuesday": [
+        19.0
+      ],
+      "wednesday": [
+        14.0,
+        19.0
+      ],
+      "thursday": [
+        19.0
+      ],
+      "friday": [
+        19.0
+      ],
+      "saturday": [
+        14.0,
+        19.0
+      ],
+      "sunday": [
+        17.0
+      ]
+    },
+    "average_rating": 0.0,
+    "price": "68.36"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "95e1dc92-a682-4af7-85ec-cafca4fc8040",
+  "fields": {
+    "title": "Death Becomes Her",
+    "description": "",
+    "image": "event-images/DeathBecomesHerImg.jpg",
+    "poster": "event-posters/DeathBecomesHer.jpeg",
+    "day": {
+      "monday": [],
+      "tuesday": [
+        19.0
+      ],
+      "wednesday": [
+        14.0,
+        19.3
+      ],
+      "thursday": [
+        19.0
+      ],
+      "friday": [
+        19.0
+      ],
+      "saturday": [
+        14.0,
+        20.0
+      ],
+      "sunday": [
+        15.0
+      ]
+    },
+    "average_rating": 0.0,
+    "price": "63.74"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "9bac30f5-fc09-420e-b1b7-355440f2421e",
+  "fields": {
+    "title": "& Juliet",
+    "description": "",
+    "image": "event-images/_JulietImage.jpg",
+    "poster": "event-posters/_Juliet_poster.jpeg",
+    "day": {
+      "monday": [],
+      "tuesday": [
+        19.0
+      ],
+      "wednesday": [
+        14.0
+      ],
+      "thursday": [
+        19.0
+      ],
+      "friday": [
+        20.0
+      ],
+      "saturday": [
+        14.0,
+        20.0
+      ],
+      "sunday": [
+        13.0,
+        18.3
+      ]
+    },
+    "average_rating": 0.0,
+    "price": "77.70"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "a2d6f68f-979f-45f7-b61d-321a75b3695e",
+  "fields": {
+    "title": "The Book of Mormon",
+    "description": "",
+    "image": "event-images/TheBookOFMormonImg.jpg",
+    "poster": "event-posters/TheBookOFMormonposter.jpeg",
+    "day": {
+      "monday": [],
+      "tuesday": [],
+      "wednesday": [
+        19.0
+      ],
+      "thursday": [
+        19.0
+      ],
+      "friday": [
+        19.0
+      ],
+      "saturday": [
+        14.0,
+        19.0
+      ],
+      "sunday": [
+        14.0,
+        19.0
+      ]
+    },
+    "average_rating": 0.0,
+    "price": "79.20"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "b044acc0-9d11-49d4-ab2e-12d6db88649b",
+  "fields": {
+    "title": "Stranger Things: The First Shadow",
+    "description": "",
+    "image": "event-images/StangerThingsImage.jpg",
+    "poster": "event-posters/StrangerThingsPoster.jpg",
+    "day": {
+      "monday": [
+        19.0
+      ],
+      "tuesday": [],
+      "wednesday": [
+        13.0,
+        19.0
+      ],
+      "thursday": [
+        19.0
+      ],
+      "friday": [
+        19.0
+      ],
+      "saturday": [
+        13.0,
+        19.0
+      ],
+      "sunday": []
+    },
+    "average_rating": 0.0,
+    "price": "64.83"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "b364910f-be37-42e3-b15f-7b8c87a8e2a8",
+  "fields": {
+    "title": "The Lion King",
+    "description": "",
+    "image": "event-images/lion_king_real_image.jpg",
+    "poster": "event-posters/lion_king_XPGKuW8.jpg",
+    "day": {
+      "monday": [],
+      "tuesday": [],
+      "wednesday": [],
+      "thursday": [],
+      "friday": [],
+      "saturday": [],
+      "sunday": []
+    },
+    "average_rating": 0.0,
+    "price": "0.00"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "b3c22834-1f12-42ff-adcf-13badca384c5",
+  "fields": {
+    "title": "Aladdin",
+    "description": "",
+    "image": "event-images/Aladdin_real_image.jpg",
+    "poster": "event-posters/Aladdin_real_image2.jpg",
+    "day": {
+      "monday": [
+        1.0,
+        6.3
+      ],
+      "tuesday": [],
+      "wednesday": [
+        7.0
+      ],
+      "thursday": [
+        1.0,
+        7.0
+      ],
+      "friday": [
+        7.0
+      ],
+      "saturday": [
+        7.0
+      ],
+      "sunday": [
+        2.0,
+        8.0
+      ]
+    },
+    "average_rating": 2.4615384615384617,
+    "price": "99.60"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "b4a092e2-7c37-49c9-9941-10c76348a137",
+  "fields": {
+    "title": "Smash",
+    "description": "",
+    "image": "event-images/Smashimg.webp",
+    "poster": "event-posters/Smashposter.webp",
+    "day": {
+      "monday": [],
+      "tuesday": [
+        19.0
+      ],
+      "wednesday": [
+        14.0,
+        19.3
+      ],
+      "thursday": [
+        19,
+        0
+      ],
+      "friday": [
+        19.0
+      ],
+      "saturday": [
+        14.0,
+        20.0
+      ],
+      "sunday": [
+        15.0
+      ]
+    },
+    "average_rating": 0.0,
+    "price": "90.87"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "b5a6f201-0d08-4345-8e39-a7877ae7c953",
+  "fields": {
+    "title": "Wicked",
+    "description": "",
+    "image": "event-images/WickedImg.webp",
+    "poster": "event-posters/wickedposter.jpg",
+    "day": {
+      "monday": [],
+      "tuesday": [
+        19.0
+      ],
+      "wednesday": [
+        14.0,
+        19.0
+      ],
+      "thursday": [
+        19.0
+      ],
+      "friday": [
+        14.0,
+        19.0
+      ],
+      "saturday": [
+        14.0,
+        20.0
+      ],
+      "sunday": [
+        19.0
+      ]
+    },
+    "average_rating": 0.0,
+    "price": "126.72"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "bc0fc946-8979-4cc1-9366-7055890ef494",
+  "fields": {
+    "title": "Real Women Have Curves",
+    "description": "",
+    "image": "event-images/RealWomenHaveCurvesImg.jpg",
+    "poster": "event-posters/RealWomenHaveCurvesPoster.jpeg",
+    "day": {
+      "monday": [],
+      "tuesday": [
+        19.3
+      ],
+      "wednesday": [
+        14.0,
+        19.3
+      ],
+      "thursday": [
+        20.0
+      ],
+      "friday": [
+        14.0,
+        20.0
+      ],
+      "saturday": [
+        20.0
+      ],
+      "sunday": [
+        15.0
+      ]
+    },
+    "average_rating": 0.0,
+    "price": "53.16"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "bd5f5239-98f8-46d8-bda1-72e4d6374e7e",
+  "fields": {
+    "title": "MJ The Musical",
+    "description": "",
+    "image": "event-images/Micheal_jackson_the_musical_image.jpg",
+    "poster": "event-posters/Micheal_jackson_the_musical_poster.jpg",
+    "day": {
+      "monday": [],
+      "tuesday": [],
+      "wednesday": [],
+      "thursday": [],
+      "friday": [],
+      "saturday": [],
+      "sunday": []
+    },
+    "average_rating": 0.0,
+    "price": "0.00"
+  }
+},
+{
+  "model": "shop.event",
+  "pk": "efccda9f-20c3-4863-8e54-369062d40a23",
+  "fields": {
+    "title": "SIX: The Musical",
+    "description": "",
+    "image": "event-images/Six_image.jpg",
+    "poster": "event-posters/Six_poster.jpg",
+    "day": {
+      "monday": [],
+      "tuesday": [],
+      "wednesday": [],
+      "thursday": [],
+      "friday": [],
+      "saturday": [],
+      "sunday": []
+    },
+    "average_rating": 4.0,
+    "price": "0.00"
+  }
+}
 ]
