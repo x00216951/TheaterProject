@@ -1,6 +1,6 @@
 from django.urls import path, include
 from .views import home, event_list, event_detail, about_us, EventCreateView, EventUpdateView, EventDeleteView
-
+app_name = 'shop'
 urlpatterns = [
     path('', home, name='home'),
     path('events/<uuid:pk>/', event_detail, name='event_detail'),

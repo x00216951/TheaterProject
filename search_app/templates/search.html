@@ -10,7 +10,7 @@
         {% if event_list %}
             {% for event in event_list %}
                 <div class="col-md-4">
-                    <a href="{% url 'event_detail' event.pk %}" class="text-decoration-none">
+                    <a href="{% url 'shop:event_detail' event.pk %}" class="text-decoration-none">
                         <div class="card border-0 shadow-lg overflow-hidden position-relative">
                             {% if event.poster %}
                                 <img src="{{ event.poster.url }}" class="card-img-top" alt="{{ event.title }}" style="height: 300px; object-fit: cover;">
