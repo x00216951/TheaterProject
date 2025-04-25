@@ -2,5 +2,27 @@
 {% load static %}
 
 {% block content %}
-
+    <div class="container">
+        <div class="row">
+            <img src="{{ actor.portrait.url }}" alt="{{ actor.fname }}" class="img-fluid col-4">
+            <div class="col-8">
+                <h2>{{ actor.fname }} {{actor.lname}}</h2>
+                <div class="text-start">
+                    <h3>Description:</h3>
+                    <p>{{ actor.description }}</p>
+                </div>
+            </div>
+        </div>
+        <div>
+            <h3>Events:</h3>
+            {% for event in actor.event.all %}
+                <div class="card" style="width: 8rem;">
+                    <a href="{% url 'shop:event_detail' event.pk %}" style="text-decoration: none;">
+                        <img src="{{ event.image.url }}" alt="{{ event.title }}" class="card-img-top">
+                        <div class="card-title">{{ event.title }}</div>
+                    </a>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
 {% endblock %}

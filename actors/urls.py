@@ -4,4 +4,5 @@ from .views import ActorListView, ActorCreateView, ActorDeleteView, ActorUpdateV
 
 urlpatterns = [
     path('', ActorListView.as_view(), name='actor_list'),
+    path('<uuid:pk>/', ActorDetailView.as_view(), name='actor_detail'),
 ]

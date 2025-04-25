@@ -7,7 +7,9 @@
             <div class="card" style="width: 12rem;">
                 <img src="{{ actor.portrait.url }}" alt="Actor {{actor.fname}} {{actor.lname}}" class="card-img-top">
                 <div class="card-body">
-                    <div class="card-title">{{actor.fname}} {{actor.lname}}</div>
+                    <a href="{% url 'actor_detail' actor.pk %}">
+                        <div class="card-title">{{actor.fname}} {{actor.lname}}</div>
+                    </a>
                 </div>
             </div>
     {% endfor %}

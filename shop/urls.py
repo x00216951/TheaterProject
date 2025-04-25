@@ -12,3 +12,4 @@ urlpatterns = [
     path('about-us/', about_us, name='about_us'),
     path('search/', include('search_app.urls')),
 ]
+
