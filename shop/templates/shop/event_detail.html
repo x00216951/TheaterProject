@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-
+{% block title %}{{ event.title }}{% endblock %}
 {% block content %}
 <div class="container mt-5">
     <div class="row align-items-center bg-dark text-white p-5 rounded shadow-lg">
@@ -52,10 +52,12 @@
         <h3>Actors:</h3>
         {% for actor in event.event_actors.all %}
             <div class="card" style="width: 6rem; height: 8rem;">
-                <img src="{{ actor.portrait.url }}" alt="Actor {{actor.fname}} {{actor.lname}}" class="card-img-top">
-                <div class="card-body">
-                    <div class="cart-text">{{ actor.fname }}</div>
-                </div>
+                <a href="{% url 'actor_detail' actor.pk %}">
+                    <img src="{{ actor.portrait.url }}" alt="Actor {{actor.fname}} {{actor.lname}}" class="card-img-top">
+                    <div class="card-body">
+                        <div class="cart-text">{{ actor.fname }}</div>
+                    </div>
+                </a>
             </div>
         {% endfor %}
     </div>

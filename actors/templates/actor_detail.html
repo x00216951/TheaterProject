@@ -14,15 +14,23 @@
             </div>
         </div>
         <div>
+        {% if is_manager %}
+            <a href="{% url 'actor_update' actor.pk %}">Edit Actor</a>
+            <a href="{% url 'actor_delete' actor.pk %}">Delete Actor</a>
+        {% endif %}  
+        </div>
+        <div>
             <h3>Events:</h3>
-            {% for event in actor.event.all %}
-                <div class="card" style="width: 8rem;">
-                    <a href="{% url 'shop:event_detail' event.pk %}" style="text-decoration: none;">
-                        <img src="{{ event.image.url }}" alt="{{ event.title }}" class="card-img-top">
-                        <div class="card-title">{{ event.title }}</div>
-                    </a>
-                </div>
-            {% endfor %}
+            <div class="row">
+                {% for event in actor.event.all %}
+                    <div class="card mx-auto" style="width: 8rem;">
+                        <a href="{% url 'shop:event_detail' event.pk %}" style="text-decoration: none;">
+                            <img src="{{ event.image.url }}" alt="{{ event.title }}" class="card-img-top">
+                            <div class="card-title">{{ event.title }}</div>
+                        </a>
+                    </div>
+                {% endfor %}
+            </div>
         </div>
     </div>
 {% endblock %}

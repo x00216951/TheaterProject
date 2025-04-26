@@ -12,7 +12,6 @@ def seating_selection(request, pk):
 
 def get_booked_seats(request, pk):
     if request.headers.get('X-Requested-With') == 'XMLHttpRequest':
-        print(pk)
         booked_seats = SeatBooking.objects.filter(event_id=pk).select_related('seat_id')
         data = [
             {

@@ -2,9 +2,9 @@
 {% load static %}
 
 {% block content %}
-<div id="actor_list">
+<div id="actor_list" class="row">
     {% for actor in actors %}
-            <div class="card" style="width: 12rem;">
+            <div class="card mx-auto" style="width: 12rem;">
                 <img src="{{ actor.portrait.url }}" alt="Actor {{actor.fname}} {{actor.lname}}" class="card-img-top">
                 <div class="card-body">
                     <a href="{% url 'actor_detail' actor.pk %}">
