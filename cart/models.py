@@ -20,6 +20,7 @@ class CartItem(models.Model):
     quantity = models.PositiveIntegerField(default=1)
     active = models.BooleanField(default=True)
     seats = models.JSONField(default=dict)
+    time = models.CharField(max_length=30)
 
 class Meta:
     db_table = 'CartItem'

@@ -24,6 +24,7 @@ class Seat(models.Model):
     number = models.IntegerField()
 
 
+
 class SeatBooking(models.Model):
     id = models.UUIDField(
         primary_key=True,
@@ -35,5 +36,8 @@ class SeatBooking(models.Model):
     event_id = models.ForeignKey(Event,
                                  related_name='booked_seats',
                                  on_delete=models.CASCADE)
-    date = models.DateField()
+    cust_name = models.CharField(max_length=220)
+    cust_email = models.EmailField()
+    time = models.CharField(max_length=30)
+
     

@@ -3,6 +3,8 @@ from django.urls import reverse_lazy
 from django.contrib.auth.models import Group
 from .forms import CustomUserCreationForm
 from .models import CustomUser
+from django.contrib.auth.mixins import UserPassesTestMixin
+
 
 # Create your views here.
 class CustomerSignUpView(CreateView):
@@ -18,7 +20,7 @@ class CustomerSignUpView(CreateView):
     
         return response
 
-class ManagerSignUpView(CreateView):
+class ManagerSignUpView(UserPassesTestMixin, CreateView):
     model = CustomUser
     form_class = CustomUserCreationForm
     template_name = 'registration/signup.html'
@@ -30,3 +32,6 @@ class ManagerSignUpView(CreateView):
         self.object.groups.add(customer_group)
         
         return response
+
+    def test_func(self):
+        return self.request.user.is_staff

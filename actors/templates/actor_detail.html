@@ -15,8 +15,8 @@
         </div>
         <div>
         {% if is_manager %}
-            <a href="{% url 'actor_update' actor.pk %}">Edit Actor</a>
-            <a href="{% url 'actor_delete' actor.pk %}">Delete Actor</a>
+            <a href="{% url 'actor_update' actor.pk %}" class="btn btn-success">Edit Actor</a>
+            <a href="{% url 'actor_delete' actor.pk %}" class="btn btn-danger">Delete Actor</a>
         {% endif %}  
         </div>
         <div>

@@ -3,8 +3,12 @@
 {% block title %}{{ event.title }} - Tickets{% endblock %}
 {% block content %}
 <div class="row seatHeading">
-  <img src="{{ event.poster.url }}" class="img-fluid rounded shadow-lg col-6" alt="{{ event.title }} Poster">
-  <h1 class="fw-bold col-4">{{ event.title }} Tickets</h1>
+  <img src="{{ event.poster.url }}" class="img-fluid rounded shadow-lg col-4" alt="{{ event.title }} Poster">
+  <div class="col-8 d-flex flex-column justify-content-center">
+    <h2 class="fw-bold">{{ event.title }} -  Tickets</h2>
+    <h3 id="timeday">{{day}} {{time}}</h3>
+    <h3 id="price">{{ event.price }}€ per Ticket</h3>
+  </div>
 </div>
 
 <div class="stage"></div>
@@ -12,6 +16,27 @@
   <table id="seatingTable">
     <tr id="A">
       <td>A</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
       <td class="seat"></td>
       <td class="seat"></td>
       <td class="seat"></td>
@@ -45,9 +70,51 @@
       <td class="seat"></td>
       <td class="seat"></td>
       <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
     </tr>
     <tr id="C">
       <td>C</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
       <td class="seat"></td>
       <td class="seat"></td>
       <td class="seat"></td>
@@ -81,9 +148,51 @@
       <td class="seat"></td>
       <td class="seat"></td>
       <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
     </tr>
     <tr id="E">
       <td>E</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
       <td class="seat"></td>
       <td class="seat"></td>
       <td class="seat"></td>
@@ -117,6 +226,262 @@
       <td class="seat"></td>
       <td class="seat"></td>
       <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr></tr>
+    <tr id="G">
+      <td>G</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr id="H">
+      <td>H</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr id="I">
+      <td>I</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr id="J">
+      <td>J</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr id="K">
+      <td>K</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+    </tr>
+    <tr id="L">
+      <td>L</td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
+      <td class="seat"></td>
     </tr>
     <tr>
       <td></td>
@@ -135,6 +500,28 @@
       <td>10</td>
       <td>11</td>
       <td>12</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>13</td>
+      <td>14</td>
+      <td>15</td>
+      <td>16</td>
+      <td>17</td>
+      <td>18</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>19</td>
+      <td>20</td>
+      <td>21</td>
+      <td>22</td>
+      <td>23</td>
+      <td>24</td>
+
     </tr>
   </table>
 </div>

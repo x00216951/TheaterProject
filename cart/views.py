@@ -22,6 +22,7 @@ def add_cart(request, item_id):
 
     if request.method == "POST":
         seats_in = json.loads(request.body).get("seats_in", {})
+        time_in = json.loads(request.body).get("time_in")
         seats = seats_in.get("seats", [])
         cart, created = Cart.objects.get_or_create(cart_id=_cart_id(request))
         
@@ -30,20 +31,22 @@ def add_cart(request, item_id):
         
         if CartItem.objects.filter(cart=cart, event=event).exists():
             cart_item = CartItem.objects.get(cart=cart, event=event)
-            cart_item.seats = seats_in
+            cart_item.seats = seats
             cart_item.quantity = len(seats)
+            cart_item.time = time_in
         else:
             cart_item = CartItem.objects.create(
                 cart=cart, 
                 event=event,
                 seats=seats,
-                quantity = len(seats)
+                quantity = len(seats),
+                time = time_in
             )
 
         cart_item.save()
         return JsonResponse({
             "message": "Seats added to cart",
-            "redirect_url": "/cart/"  # Redirect URL (modify as needed)
+            "redirect_url": "/cart/"
         })
     return JsonResponse({"error": "Invalid request"}, status=400)
 
@@ -118,12 +121,13 @@ def cart_remove(request, item_id):
     return redirect('cart:cart_detail')
 
 
-def full_remove(request, item_id):
+def full_remove(request, event_id):
     """Removes the entire event from the cart regardless of quantity."""
     cart = Cart.objects.get(cart_id=_cart_id(request))
-    event = get_object_or_404(Event, id=item_id)
-    cart_item = CartItem.objects.get(event=event, cart=cart)
+    event = get_object_or_404(Event, id=event_id)
+    cart_item = CartItem.objects.filter(event=event, cart=cart)
     cart_item.delete()
+    print("yo")
     return redirect('cart:cart_detail')
 
 def empty_cart(request):
@@ -149,10 +153,9 @@ def book_seats(request):
     customer_details = session.customer_details
     if not customer_details or not customer_details.address:
         raise ValueError("Missing information in the Stripe session.")
-    billing_address = customer_details.address
-    billing_name = customer_details.name
-    shipping_address = customer_details.address
-    shipping_name = customer_details.name
+    customer_name = customer_details.name
+    print(customer_name)
+    customer_email_address = customer_details.email
 
     try:
         cart = Cart.objects.get(cart_id=_cart_id(request))
@@ -165,7 +168,9 @@ def book_seats(request):
     for item in cart_items:
         event = item.event
         seats = item.seats
-        date = datetime.datetime.now().date()
+        date = item.time
+        email = customer_email_address
+        name = customer_name
         for seat in seats:
             try:
 
@@ -176,7 +181,9 @@ def book_seats(request):
                 SeatBooking.objects.create(
                     event_id=event,
                     seat_id=seat,
-                    date=date
+                    time=date,
+                    cust_name=name,
+                    cust_email=email
                 )
             except Exception as e:
                 print(f"Error: {e}")

@@ -1,15 +1,6 @@
 [
     {
-        "model": "seating.theatre",
-        "pk": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
-        "fields": {
-            "name": "Broadway",
-            "no_seats": 500
-        }
-    },
-    {
         "model": "seating.seat",
-        "pk": "0581279b-78cc-40cc-8c9c-51d1a1acb969",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -18,7 +9,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "09ae9b6e-14aa-4fc7-9f46-a6ab9d518007",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -27,7 +17,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "0b2388ec-ebdc-4aea-8963-e3611f8a4bda",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -36,7 +25,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "0bddfc5f-5b39-43eb-90f3-6eddada031e5",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -45,7 +33,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "142edb98-6059-41db-8165-91dbddc731a3",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -54,7 +41,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "1afc54d9-108b-4c72-96ac-28b415cb1f69",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -63,7 +49,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "1ed44fad-0a5f-4693-af1e-18a22ba97a1c",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -72,7 +57,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "252a432b-5a5e-4057-8d76-2d59bb99bd09",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -81,7 +65,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "25c06536-7623-4fe5-b879-e2c7b340d141",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -90,7 +73,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "267c84b4-f1df-4b0c-9d6f-078189f8aff5",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -99,7 +81,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "271f7a07-4550-4ad7-b3d5-0a61d4955174",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -108,7 +89,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "28461713-96da-4a85-9e97-bea29b5dd22b",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -117,7 +97,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "291a9498-7f9b-48aa-ad8a-68e13be34850",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -126,7 +105,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "2c081f21-e24e-4301-b7f6-a1874fa79238",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -135,7 +113,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "363da121-b006-48b6-b85c-ca70648a32e0",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -144,7 +121,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "36dee221-d166-46cd-a088-e7c8d8e0869b",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -153,7 +129,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "37d9aebf-68f5-43f9-b9fc-c9893b5a1f23",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -162,7 +137,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "3d372c3d-6319-4100-93a7-56cdec36e013",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -171,7 +145,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "3ea80979-1458-445a-8cab-0d31cb3185d1",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -180,7 +153,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "4094297d-eca3-48fd-aa0c-91d1a29b4efb",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -189,7 +161,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "474d2137-9543-46cc-b2b8-573f4df752de",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -198,7 +169,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "47a78bae-b0e7-482e-9b3c-ca2d43dede9a",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -207,7 +177,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "4adef1c2-c594-46f4-867f-8c8294c88f36",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -216,7 +185,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "4b190802-a689-4b64-bfe1-f789764b67bc",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -225,7 +193,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "52520154-5400-477a-b816-1888513fe7a9",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -234,7 +201,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "55a05ae3-090a-438f-bd59-b746e3088b01",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -243,7 +209,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "55e34832-e377-472d-aa24-77545c9cf4c5",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -252,7 +217,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "5f6d82f6-2397-46a7-a5d4-7007fa54e076",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -261,7 +225,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "62a1fa32-83be-4fb0-bcd4-80eeca2aa815",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -270,7 +233,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "62a2a011-3a1d-445f-a354-765ee63bf8dc",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -279,7 +241,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "6b8e03e0-bed3-4781-9110-81ad43d42cd4",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -288,7 +249,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "6f11bf53-6da9-47e4-b345-fa92441f48fb",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -297,7 +257,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "6f18ac28-f68a-4d63-98ce-eca3227ca2ad",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -306,7 +265,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "738fe98e-c31a-47fc-b690-d4393cd2143f",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -315,7 +273,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "7603a4b8-9382-4601-8610-905345bf581c",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -324,7 +281,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "7b7e2a80-3f9f-4066-8174-c584191a3f51",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -333,7 +289,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "7d6c3441-872d-4659-bdff-2a36fb7ca093",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -342,7 +297,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "7e09afdb-13ec-4acc-81b2-97513d0d915d",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -351,7 +305,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "7f1e0fdb-4b93-4bb5-99fc-5aaad81ed7e6",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -360,7 +313,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "8558bb7a-35a6-48d2-b12e-4d3f58a9adbd",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -369,7 +321,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "8576b41f-5d1e-4ce4-ac0d-650519014b4b",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -378,7 +329,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "881404bd-29fe-431a-8ba2-8988d449ba62",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -387,7 +337,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "898e3c3b-f9b3-4762-bbd7-4e4fd0b8cff8",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -396,7 +345,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "910a0332-d185-4c38-9bf3-8916f4348a26",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -405,7 +353,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "935a635a-0727-4d1d-9d6d-483d6b1c8e0b",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -414,7 +361,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "9b98732c-4471-4abd-a16e-06bc405582e1",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -423,7 +369,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "9bfbfade-f0c8-4e9c-831a-76f7660d991e",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -432,7 +377,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "9e200c40-09b1-4681-a938-3c41dd552b41",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -441,7 +385,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "9e47512c-a984-4a5e-8923-8220ef0feaf6",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -450,7 +393,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "a3e124f4-5bbc-43bd-8e57-5e5c6871cec3",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -459,7 +401,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "a938e7aa-18dc-4f92-9870-2773f03f83d1",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -468,7 +409,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "ab6fe54b-69b6-4a46-9092-1a60fb9392bc",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -477,7 +417,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "b45c3bb8-9ad4-4dbd-ac55-07e013f28fcb",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -486,7 +425,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "b5358f5f-57e1-452f-b300-89e49a79180a",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -495,7 +433,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "ba54722d-856a-41fd-95eb-054cffcc6ff7",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -504,7 +441,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "bd574bb8-bbf1-4719-a6bd-a87941800a03",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -513,7 +449,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "c05055a8-33df-4cf7-a44a-f79734bb0caf",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -522,7 +457,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "c19a3f60-1e05-4553-882b-9b545723cb03",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -531,7 +465,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "c9fe7286-37a9-4c68-84d9-81320d6121c0",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -540,7 +473,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "ca2ca17d-1239-4cfd-b093-8e53e50b097a",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -549,7 +481,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "ca9b1ee2-eb40-488b-a12f-c94065ba72ce",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
@@ -558,7 +489,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "cbfb816d-98da-4d0f-a45f-e3522d785c2a",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -567,7 +497,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "cdaaa747-a636-4045-84ba-d325556ffc11",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "C",
@@ -576,7 +505,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "d58590df-7a93-4bcf-97c0-36731417bb44",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -585,7 +513,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "da5d9dd2-ef32-4939-bde0-d394f49fa504",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -594,7 +521,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "e020a7ee-cbe4-47e3-8167-8d38bc86475e",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "F",
@@ -603,7 +529,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "e910e8ba-22f4-442e-ad3e-680f8d96cf26",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -612,7 +537,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "ed3277a6-312e-43c9-85fe-cb8d1363bdfa",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -621,7 +545,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "f14258a1-4205-471c-9906-344832ea6e84",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "D",
@@ -630,7 +553,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "f3379e43-87cf-435e-85f6-b1f46f74ab46",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "E",
@@ -639,7 +561,6 @@
     },
     {
         "model": "seating.seat",
-        "pk": "f47374e1-a12d-4a61-a83b-6288934d818d",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "B",
@@ -648,11 +569,1738 @@
     },
     {
         "model": "seating.seat",
-        "pk": "f860b2fd-b9e9-4fb7-9790-dfaf7239c172",
         "fields": {
             "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
             "row": "A",
             "number": 8
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "A",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "B",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "C",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "D",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "E",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "F",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 1
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 2
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 3
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 4
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 5
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 6
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 7
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 8
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 9
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 10
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 11
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "G",
+            "number": 12
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 1
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 2
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 3
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 4
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 5
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 6
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 7
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 8
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 9
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 10
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 11
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "H",
+            "number": 12
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 1
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 2
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 3
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 4
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 5
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 6
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 7
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 8
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 9
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 10
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 11
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "I",
+            "number": 12
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 1
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 2
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 3
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 4
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 5
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 6
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 7
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 8
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 9
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 10
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 11
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "J",
+            "number": 12
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 1
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 2
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 3
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 4
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 5
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 6
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 7
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 8
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 9
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 10
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 11
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "K",
+            "number": 12
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 14
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 15
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 16
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 17
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 18
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 19
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 20
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 21
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 22
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 23
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 24
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 13
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 1
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 2
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 3
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 4
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 5
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 6
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 7
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 8
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 9
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 10
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 11
+        }
+    },
+    {
+        "model": "seating.seat",
+        "fields": {
+            "theatre_id": "a2d6c58f-3f97-428b-bdb8-12e0123dfebe",
+            "row": "L",
+            "number": 12
         }
     }
 ]

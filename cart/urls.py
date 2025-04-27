@@ -23,7 +23,6 @@ urlpatterns = [
     # Update this to accept a UUID for item_id
     path('add_to_cart/<item_id>/', views.add_cart, name='add_cart_event'),
     path('', views.cart_detail, name='cart_detail'),
-    path('remove/<uuid:item_id>/', views.cart_remove, name='cart_remove'),
     path('remove/<uuid:event_id>/', full_remove, name='full_remove'),
     path('empty_cart/', empty_cart, name='empty_cart'),
     path('book_seats/', book_seats, name='book_seats'),

@@ -18,7 +18,7 @@ class ActorCreateView(ManagerAccessMixin, CreateView):
     model = Actor
     template_name = 'new_actor.html'
     fields = ['fname', 'lname', 'portrait', 'event', 'description']
-    success_url = reverse_lazy('actor_detail')
+    success_url = reverse_lazy('actor_list')
 
 class ActorUpdateView(ManagerAccessMixin, UpdateView):
     model = Actor

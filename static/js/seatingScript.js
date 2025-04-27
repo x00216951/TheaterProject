@@ -1,14 +1,17 @@
 const seatingCount = document.getElementById('selectedCount');
 const submitButton = document.getElementById('bookingButton');
 const eventId = window.location.href.split('/')[4];
+const timeday = document.getElementById('timeday').innerHTML;
 
 // Function that gets called when the site is loaded to give all the seats that are booked in the database the class booked
 $.ajax({
-  url: window.location.href + "get-seats/",
+  url: window.location.href.split('?')[0] + "get-seats/",
   type: "GET",
   dataType: "json",
+  data: { time: timeday },
   success: function(response) {
       $.each(response.data, function(index, item) {
+          console.log("1");
           document.getElementById(item.row).getElementsByClassName('seat')[item.number - 1].classList.add('booked');
       });
   },
@@ -41,9 +44,12 @@ function updateSelectedCount() {
   if (selectedSeats.length > 0) {
     seatingCount.innerHTML = "Currently " + selectedSeats.length + " Seats selected.";
     submitButton.disabled = false;
+    let total = parseFloat(document.getElementById('price').innerHTML.split('€')[0]) * selectedSeats.length
+    document.getElementById('total').innerHTML = "Current Total: " + total.toFixed(2) + "€";
   } else {
     seatingCount.innerHTML = "";
     submitButton.disabled = true;
+    document.getElementById('total').innerHTML = "Current Total: 0.00€";
   }
 
 }
@@ -63,7 +69,7 @@ function addToCart() {
     url: "/cart/add_to_cart/" + eventId + "/",
     type: "POST",
     dataType: "json",
-    data: JSON.stringify({ seats_in: seatData }),
+    data: JSON.stringify({ seats_in: seatData, time_in: timeday }),
     headers: {
       "X-CSRFToken": getCSRFToken()
     },
