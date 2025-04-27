@@ -1,5 +1,6 @@
 from django.urls import path, include
 from .views import home, event_list, event_detail, about_us, EventCreateView, EventUpdateView, EventDeleteView
+from . import views
 app_name = 'shop'
 urlpatterns = [
     path('', home, name='home'),
@@ -11,5 +12,7 @@ urlpatterns = [
     path('events/', event_list, name='all_events'),  # ✅ cleaner, matches intent
     path('about-us/', about_us, name='about_us'),
     path('search/', include('search_app.urls')),
+    path('test-email/', views.test_email, name='test_email'),
+    
 ]
 
