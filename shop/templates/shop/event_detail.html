@@ -47,10 +47,10 @@
     <div class="row actors justify-content-center">
         <h3>Actors:</h3>
         {% for actor in event.event_actors.all %}
-            <div class="card" style="width: 6rem; height: 8rem;">
+            <div class="card mx-2" style="width: 7rem; height: 9rem;">
                 <a href="{% url 'actor_detail' actor.pk %}">
                     <img src="{{ actor.portrait.url }}" alt="Actor {{actor.fname}} {{actor.lname}}" class="card-img-top">
-                    <div class="card-body">
+                    <div class="card-body px-0">
                         <div class="cart-text">{{ actor.fname }}</div>
                     </div>
                 </a>
