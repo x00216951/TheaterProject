@@ -42,7 +42,6 @@ INSTALLED_APPS = [
     'shop',
     'seating',
      'cart',
-    'bookings',
     'search_app',
     'contact',
     'actors',

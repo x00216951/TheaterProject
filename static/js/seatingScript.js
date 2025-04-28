@@ -6,7 +6,7 @@ const timeday = document.getElementById('timeday').innerHTML;
 // Function that gets called when the site is loaded to give all the seats that are booked in the database the class booked
 $.ajax({
   url: window.location.href.split('?')[0] + "get-seats/",
-  type: "GET",
+  method: "GET",
   dataType: "json",
   data: { time: timeday },
   success: function(response) {
@@ -67,7 +67,7 @@ function addToCart() {
   // Ajax function to send the post request to django route
   $.ajax({
     url: "/cart/add_to_cart/" + eventId + "/",
-    type: "POST",
+    method: "POST",
     dataType: "json",
     data: JSON.stringify({ seats_in: seatData, time_in: timeday }),
     headers: {
